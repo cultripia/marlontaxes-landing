@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marlon Taxes</title>
+<meta name="description" content="Marlon Taxes. Escríbenos por WhatsApp para recibir información sobre cómo presentar tus taxes en Estados Unidos.">
+<meta name="theme-color" content="#F7F7F5">
+<meta property="og:title" content="Marlon Taxes">
+<meta property="og:description" content="Información en español sobre cómo presentar tus taxes en Estados Unidos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_US">
+<meta property="og:url" content="https://marlontaxes.com/">
+<meta property="og:image" content="https://marlontaxes.com/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://marlontaxes.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3Cpath d='M9 26h14' stroke='%23B89A52' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Playfair Display;src:url(fonts/playfair.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--onix:#111;--carbon:#303030;--blanco:#fff;--marfil:#F7F7F5;--dorado:#B89A52}
+*{box-sizing:border-box;margin:0}
+html{background:var(--onix)}
+body{color:var(--onix);font:600 1rem/1.4 Manrope,system-ui,sans-serif;background:var(--marfil)}
+main{position:relative;isolation:isolate;height:100vh;height:100svh;min-height:520px;display:flex;flex-direction:column;overflow:hidden}
+.fondo{position:absolute;inset:0;z-index:-1;background:radial-gradient(75% 34% at 50% 13%,#f7f7f5 35%,#f7f7f500),radial-gradient(70% 36% at 50% 60%,#fffd 25%,#fff0),url(img/fondo-movil.webp) top center/cover}
+h1{padding:calc(clamp(24px,5.5vh,52px) + env(safe-area-inset-top)) 20px 0;text-align:center;font:500 clamp(3.4rem,min(21vw,12.5vh),7rem)/.92 "Playfair Display",Georgia,serif;letter-spacing:-.03em}
+h1 span{display:block}
+h1::after{content:"";display:block;width:56px;height:3px;border-radius:3px;margin:clamp(12px,2.4vh,20px) auto 0;background:var(--dorado)}
+.foto{flex:1 1 0;min-height:0;position:relative;z-index:1;margin-top:clamp(8px,2vh,20px);pointer-events:none}
+.foto img{position:absolute;left:50%;bottom:-5px;translate:-50% 0;width:min(88vw,560px);height:100%;object-fit:contain;object-position:50% 100%}
+.mesa{position:relative;padding:28px 20px calc(24px + env(safe-area-inset-bottom));background:var(--onix);border-radius:36px 36px 0 0;box-shadow:0 -18px 50px #1112}
+.wa{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;max-width:520px;margin:0 auto;padding:14px 16px 14px 14px;background:var(--blanco);color:var(--onix);
+  text-decoration:none;border-radius:32px;font-size:1.0625rem;line-height:1.28;transition:transform .25s,box-shadow .25s}
+.icono{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--onix);color:var(--blanco)}
+.wa small{display:block;margin-top:4px;font-size:.9375rem;color:var(--carbon);white-space:nowrap}
+.flecha{color:#8a6f2e;transition:transform .25s}
+.wa:hover{transform:translateY(-2px);box-shadow:0 10px 30px #0008}.wa:hover .flecha{transform:translateX(4px)}
+.wa:active{transform:scale(.985)}
+.wa:focus-visible{outline:3px solid var(--dorado);outline-offset:4px}
+@media (max-width:370px){.mesa{padding-inline:16px}.wa .flecha{display:none}.wa{grid-template-columns:auto 1fr}}
+@media (min-width:800px) and (orientation:landscape){
+  .fondo{background:radial-gradient(42% 60% at 22% 42%,#f7f7f5 45%,#f7f7f500),radial-gradient(34% 62% at 71% 50%,#fffd 25%,#fff0),url(img/fondo-escritorio.webp) top right/cover}
+  h1{position:absolute;left:6vw;top:0;bottom:var(--mesa);display:flex;flex-direction:column;justify-content:center;padding:0;text-align:left;font-size:min(12vw,25vh)}
+  h1::after{margin:3.2vh 0 0;width:72px}
+  main{--mesa:clamp(116px,19vh,176px);min-height:320px}
+  .foto{margin:4vh 4vw 0 46vw}
+  .foto img{width:100%}
+  .mesa{height:var(--mesa);display:flex;align-items:center;padding:0 6vw;border-radius:48px 48px 0 0}
+  .wa{margin:0;width:min(480px,44vw)}
+}
+@media (prefers-reduced-motion:no-preference){
+  @keyframes sube{from{opacity:0;transform:translateY(18px)}}
+  .foto{animation:sube .7s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="fondo" aria-hidden="true"></div>
+  <h1><span>Marlon </span><span>Taxes</span></h1>
+  <div class="foto"><img src="img/marlon.webp" srcset="img/marlon-760.webp 760w, img/marlon.webp 1220w" sizes="(min-width:800px) 50vw, 88vw" alt="Marlon García, sonriendo, con los brazos apoyados sobre una mesa" fetchpriority="high"></div>
+  <div class="mesa"><a class="wa" href="https://wa.me/13177671233?text=Necesito%20informaci%C3%B3n%20sobre%20c%C3%B3mo%20presentar%20mis%20taxes.">
+    <span class="icono"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.42"/></svg></span>
+    <span>Necesito información sobre cómo presentar mis taxes<small>WhatsApp +1 (317) 767-1233</small></span>
+    <svg class="flecha" width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M0 7h20M14 1l6 6-6 6"/></svg>
+  </a></div>
+</main>
+</body>
+</html>
